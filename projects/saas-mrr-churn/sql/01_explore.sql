@@ -1,0 +1,3 @@
+-- Week 1: first look at the Tallybook data.
+-- Run the load script first, then open tallybook.duckdb in DuckDB or DBeaver.
+-- For each query, add a comment with what the result tells you.

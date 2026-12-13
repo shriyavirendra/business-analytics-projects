@@ -1,0 +1,7 @@
+plan_id,product,billing_interval,unit_amount_cents
+starter_monthly,Starter,month,1500
+starter_yearly,Starter,year,15000
+growth_monthly,Growth,month,3500
+growth_yearly,Growth,year,35000
+scale_monthly,Scale,month,6000
+scale_yearly,Scale,year,60000
